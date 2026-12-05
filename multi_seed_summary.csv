@@ -1,0 +1,9 @@
+,,net_pnl,net_pnl,sharpe,sharpe,max_drawdown,max_drawdown,fills,avg_inventory
+,,mean,std,mean,std,mean,std,mean,mean
+mode,strategy,,,,,,,,
+adversarial,aegismm,136.2075,19.8667,3.1409,0.5673,8.6732,2.7225,1562.6,-0.3185
+adversarial,avellaneda_stoikov,105.1117,22.3705,2.1689,0.544,12.5778,4.2291,1725.05,-0.4452
+adversarial,symmetric,106.2066,22.8091,2.1482,0.5406,12.7545,4.3376,1727.85,-0.4477
+original,aegismm,175.7626,19.4349,4.0725,0.545,7.5999,2.045,1825.0,0.0942
+original,avellaneda_stoikov,151.2785,20.7511,3.5714,0.6344,8.4544,2.3854,1903.75,-0.431
+original,symmetric,152.8823,21.7387,3.3702,0.6054,8.63,2.197,1911.5,-0.6502

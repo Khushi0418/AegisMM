@@ -1,0 +1,13 @@
+simulation:
+  steps: 2000
+  seed: 42
+  initial_price: 100.0
+  tick_size: 0.01
+  fee_bps: 1.0
+risk:
+  max_inventory: 20
+  max_drawdown: 100.0
+strategy:
+  risk_aversion: 0.08
+  base_half_spread: 0.05
+  max_quote_size: 3
