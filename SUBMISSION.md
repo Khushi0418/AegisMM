@@ -65,9 +65,11 @@ Dependencies are pinned in `requirements.txt`; Python 3.12 is used.
 
 ## 7. Trade-Offs and Scalability
 
-The simulator prioritizes reproducibility and modularity over exchange-level realism. Its fill model uses simplified price thresholds and does not model queue position, latency, or full order-book matching.
+The simulator prioritizes reproducibility and modularity over exchange-level realism. Its simplified fill model does not account for queue position, network latency, or full order-book matching.
 
-The current design is single-asset and in-memory. A larger implementation could introduce event-driven processing, realistic order-book matching, persistent market data, multiple assets, and distributed execution components. These are future extensions, not current capabilities.
+The current implementation is single-asset, sequential, and in-memory. At 10× simulation throughput, potential bottlenecks include sequential event processing, repeated rolling-window signal calculations, and in-memory result storage. These could be addressed through incremental signal updates, optimized event processing, batched analytics, and persistent or streaming data storage. For multi-asset scaling, independent simulations could be distributed across workers.
+
+These are proposed improvements and have not yet been implemented or benchmarked.
 
 ## 8. AI Assistance Audit Log
 
