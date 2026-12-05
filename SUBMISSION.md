@@ -5,7 +5,7 @@
 **Institution:** Vellore Institute of Technology  
 **Roll Number:** 23BCE0266  
 **GitHub Repository:** https://github.com/Khushi0418/AegisMM  
-**Frozen Commit SHA:** 1054205d2fac312fc28ca577a6dfef8a644f47f1
+**Initial Code Snapshot Commit:** 1054205d2fac312fc28ca577a6dfef8a644f47f1
 
 ## 1. Problem Definition
 
